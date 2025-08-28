@@ -8,7 +8,7 @@ const Team = () => {
       name: "Dr. Shashidhar Tantry",
       title: "Director, IoT Maker's Space",
       designation: "Professor",
-      email: "nm1418@pes.edu",
+      email: "stantry@pes.edu",
       profile: "https://staff.pes.edu/nm1418/",
       researchInterests: ["Analog VLSI", "Device Modelling", "Circuit Optimization", "Biomedical Signal Processing", "Sensor Interface"],
       achievements: [
@@ -22,7 +22,7 @@ const Team = () => {
       name: "Dr. Ananda M",
       title: "Associate Professor",
       designation: "Associate Professor",
-      email: "nm1435@pes.edu", 
+      email: "anandam@pes.edu", 
       profile: "https://staff.pes.edu/nm1435/",
       researchInterests: ["RF VLSI", "MIMO Communication", "FPGA", "Embedded Systems", "Robotics"],
       achievements: [
@@ -36,7 +36,7 @@ const Team = () => {
       name: "Lokesh L",
       title: "Assistant Professor",
       designation: "Assistant Professor",
-      email: "nm1426@pes.edu",
+      email: "lokeshl@pes.edu",
       profile: "https://staff.pes.edu/nm1426/",
       researchInterests: ["Analog VLSI Design", "Power Electronics", "Circuit Simulation", "Digital Electronics"],
       achievements: [

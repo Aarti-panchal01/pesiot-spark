@@ -10,52 +10,58 @@ const Publications = () => {
 
   const publications = [
     {
-      title: "Bio Algorithms for Resource Optimisation",
+      title: "Bio Algorithms for Resource Optimisation and Analysis of Data",
       conference: "ICAECIS 2023",
-      authors: ["Dr. Shashidhar Tantry", "Research Team"],
+      authors: ["M. N. H", "K. Pravallika", "K. Chaitanya", "D. S. Saarthak", "Ananda M"],
       year: "2023",
       type: "Conference",
-      doi: "10.1109/ICAECIS.2023.xxxxx"
+      doi: "10.1109/ICAECIS58353.2023.10170678",
+      link: "https://doi.org/10.1109/ICAECIS58353.2023.10170678"
     },
     {
-      title: "Smart Chair Posture Detection using IoT",
+      title: "Smart Chair Posture Detection and Correction Using IoT",
       conference: "ICTIS 2023 (Springer)",
-      authors: ["Dr. Ananda M", "Students"],
-      year: "2023", 
-      type: "Journal",
-      doi: "10.1007/s12345-023-xxxxx"
+      authors: ["Shreyas H.S.", "Satwika G.", "Manjunath P.", "Shiva M.", "Ananda M"], 
+      year: "2023",
+      type: "Book Chapter",
+      doi: "10.1007/978-981-99-3982-4_4",
+      link: "https://doi.org/10.1007/978-981-99-3982-4_4"
     },
     {
-      title: "IoT-Based Home Security System",
+      title: "Independent, Integrated, Reconfigurable IOT based Home Security System",
       conference: "ICSSIT 2022",
-      authors: ["Lokesh L", "Research Team"],
+      authors: ["K. S. Keerthi", "A. A. Yadwad", "K. S. Kumar", "Amandeep", "A. M"],
       year: "2022",
       type: "Conference",
-      doi: "10.1109/ICSSIT.2022.xxxxx"
+      doi: "10.1109/ICSSIT53264.2022.9716511",
+      link: "https://doi.org/10.1109/ICSSIT53264.2022.9716511"
     },
     {
       title: "Remote Controlled Patrolling Robot",
-      conference: "Springer Lecture Notes",
-      authors: ["Dr. Shashidhar Tantry", "Dr. Ananda M"],
+      conference: "Springer Lecture Notes in Networks and Systems",
+      authors: ["Krishna S.P.V.", "Tuteja V.", "Hithesh C.S.", "Rahul A.", "Ananda M"],
       year: "2022",
       type: "Book Chapter",
-      doi: "10.1007/978-3-030-xxxxx-x_xx"
+      doi: "10.1007/978-981-19-2500-9_35",
+      link: "https://doi.org/10.1007/978-981-19-2500-9_35"
     },
     {
-      title: "Advanced VLSI Design Methodologies",
-      conference: "IEEE Transactions on VLSI",
-      authors: ["Dr. Shashidhar Tantry"],
-      year: "2023",
+      title: "Modeling of Read Channel for Biomedical Sensors",
+      conference: "International Journal of Science & Research (IJSR)",
+      authors: ["Lokesh L", "Shashidhar Tantry"],
+      year: "2016",
       type: "Journal",
-      doi: "10.1109/TVLSI.2023.xxxxx"
+      doi: "IJSR-2016",
+      link: "#"
     },
     {
-      title: "RF Communication Systems for IoT",
-      conference: "International Journal of RF Engineering",
-      authors: ["Dr. Ananda M"],
-      year: "2023",
+      title: "Design and Analysis of Frequency Synthesizer for OFDM",
+      conference: "International Journal of Applied Engineering Research (IJAER)",
+      authors: ["Deepak C V", "Ananda M"],
+      year: "2015",
       type: "Journal", 
-      doi: "10.1016/j.rfe.2023.xxxxx"
+      doi: "IJAER-Vol.10-No.48-2015",
+      link: "#"
     }
   ];
 
@@ -140,13 +146,21 @@ const Publications = () => {
                         <span className="text-xs text-accent font-mono">
                           DOI: {pub.doi}
                         </span>
-                        <Button 
-                          size="sm" 
-                          variant="ghost" 
-                          className="text-accent hover:text-secondary p-2"
+                        <a 
+                          href={pub.link} 
+                          target="_blank" 
+                          rel="noopener noreferrer"
+                          className={pub.link === '#' ? 'pointer-events-none' : ''}
                         >
-                          <ExternalLink className="h-4 w-4" />
-                        </Button>
+                          <Button 
+                            size="sm" 
+                            variant="ghost" 
+                            className="text-accent hover:text-secondary p-2"
+                            disabled={pub.link === '#'}
+                          >
+                            <ExternalLink className="h-4 w-4" />
+                          </Button>
+                        </a>
                       </div>
                     </CardContent>
                   </Card>

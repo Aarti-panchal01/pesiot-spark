@@ -109,16 +109,21 @@ const Footer = () => {
               <div className="flex items-center gap-3">
                 <Mail className="h-5 w-5 text-tech-green-light flex-shrink-0" />
                 <a 
-                  href="mailto:nm1418@pes.edu" 
+                  href="mailto:stantry@pes.edu" 
                   className="text-sm text-gray-300 hover:text-white transition-colors duration-300"
                 >
-                  nm1418@pes.edu
+                  stantry@pes.edu
                 </a>
               </div>
               
               <div className="flex items-center gap-3">
                 <Phone className="h-5 w-5 text-tech-green-light flex-shrink-0" />
-                <span className="text-sm text-gray-300">+91-80-XXXX-XXXX</span>
+                <a 
+                  href="tel:8026721983" 
+                  className="text-sm text-gray-300 hover:text-white transition-colors duration-300"
+                >
+                  +91-80-2672-1983
+                </a>
               </div>
             </div>
           </div>
